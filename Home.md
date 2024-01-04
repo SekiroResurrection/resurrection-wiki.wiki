@@ -6,8 +6,11 @@
 
 ## What are you looking for?
 
-- **[[Bosses]]**
+- **[[Bosses]]** `25 new or enhanced bosses`
 - **[[Items]]**
 - **[[Maps]]**
 - **[[Prosthetics]]**
 - **[[Skills]]**
+---
+- **[[Combat Features]]** `Projectile reflection, recoil counters and clashing.`
+- **[[QoL Improvements]]** `Better idols: Kuro's Charm & Bell Demon shortcuts`
