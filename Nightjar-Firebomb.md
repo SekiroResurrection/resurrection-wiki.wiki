@@ -1,8 +1,8 @@
 ![Crimson Tanto](https://github.com/SekiroResurrection/resurrection-wiki/blob/main/Wiki/Items/Firebomb.png?raw=true)
 
-| Emblem cost | Can be held / Can be stored | 
-|:---:|:---:|
-| 4 | 1 / 1 |
+| Cost | Can be held / Can be stored | 
+|:---|:---:|
+| 4 Spirit Emblems | 1 / 1 |
 
 _Allows one to detonate a powerful explosive at the risk of death._
 
