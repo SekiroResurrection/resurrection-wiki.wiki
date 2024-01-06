@@ -1,4 +1,4 @@
-![Crimson Tanto](https://github.com/SekiroResurrection/resurrection-wiki/blob/main/Wiki/Items/Firebomb.png?raw=true)
+![Nightjar Firebomb](https://github.com/SekiroResurrection/resurrection-wiki/blob/main/Wiki/Items/Firebomb.png?raw=true)
 
 | Cost | Can be held / Can be stored | 
 |:---|:---:|
@@ -29,7 +29,7 @@ Dropped by **[[Nightjar Elite - Kamikaze Raven]]** at the rooftops of **Ashina C
 
 **💡 The self-inflicted damage is not obligatory.**
 
-> Using the following prosthetics, you can avoid damage and use Nightjar's Firebomb to great effect.
+> Using the following prosthetics, you can avoid receiving damage and use the Nightjar's Firebomb to great effect.
 - **Phoenix Umbrella:**
 > Use the Phoenix Umbrella to deflect the explosion. This will charge 1 out of the 3 charge levels of the Phoenix Umbrella, allowing for a more powerful counter hit.
 - **Mist Raven:**
