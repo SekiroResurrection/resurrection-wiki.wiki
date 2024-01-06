@@ -9,7 +9,7 @@
 # 🗻 [[Maps]]
 - **[[Ashina Outskirts]]**
 - **[[Ashina Castle]]**
-- **[[Sunken Valley]]**
 - **[[Senpou Temple]]**
+- **[[Sunken Valley]]**
 # 🦾 [[Prosthetics]]
 - **[[Struggler's Prosthetic]]**
