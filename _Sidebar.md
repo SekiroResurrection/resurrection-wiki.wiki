@@ -2,7 +2,7 @@
 # ⚔️ [[Bosses]]
 # 🎒 [[Items]]
 - **[[Crimson Tanto]]**
-- **[[Mibu Balloon of Skill]]**
+- **[[Mibu Balloon of Experience]]**
 - **[[Nightjar Firebomb]]**
 # **🤹 [[Skills]]**
 - **[[Masamune's Edge]]**
