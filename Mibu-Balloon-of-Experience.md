@@ -16,8 +16,17 @@ Grants the player 1 Skill point when used.
 
 # How to get
 
+`2x`: Dropped by **[[Shinobi Hunter Go'riku of Misen]]** at the starting level.
+
+`1x`: Near **[Naomori Kawarida](https://github.com/SekiroResurrection/resurrection-wiki/wiki/Generals)** in **Ashina Outskirts**.
+ 
 `1x`: Dropped by **[[Nightjar Elite - Kamikaze Raven]]** at the rooftops of **Ashina Castle**.
 
 `1x`: Dropped by **[[Failed Experiment]]** at the **Senpou Temple** courtyard.
 
 `1x`: Dropped by **[[Red Guard Elite Masashige Yamagata]]** at the **Ashina Castle** side bridge during the first invasion.
+
+`2x`: Dropped by **[[Genichiro Ashina]]** at the top of **Ashina Castle**.
+
+
+
